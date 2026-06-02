@@ -1,0 +1,9 @@
+# Workflow original con datos reales — NUNCA subir
+workflow.original.json
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
